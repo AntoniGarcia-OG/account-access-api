@@ -1,0 +1,32 @@
+{
+  "name": "account-access-api",
+  "version": "1.0.0",
+  "description": "Node.js and Express REST API that handles user account creation, authentication, and access management.",
+  "keywords": [
+    "account",
+    "access",
+    "auth",
+    "authentication",
+    "users",
+    "api",
+    "rest",
+    "nodejs",
+    "express",
+    "security"
+  ],
+  "license": "ISC",
+  "author": "Antoni García <antonigarcia.og@gmail.com> (https://github.com/AntoniGarcia-OG)",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "morgan": "^1.10.1"
+  }
+}
